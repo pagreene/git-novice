@@ -3,9 +3,9 @@ title: Tracking Changes
 teaching: 20
 exercises: 0
 questions:
-- "How do I record changes in Git?"
+- "How do I store changes in Git?"
 - "How do I check the status of my version control repository?"
-- "How do I record notes about what changes I made and why?"
+- "How do I track notes about what changes I made and why?"
 objectives:
 - "Go through the modify-add-commit cycle for one or more files."
 - "Explain where information is stored at each stage of that cycle."
@@ -30,7 +30,7 @@ Let's create a file called `mars.txt` that contains some notes
 about the Red Planet's suitability as a base.
 We'll use `nano` to edit the file;
 you can use whatever editor you like.
-In particular, this does not have to be the `core.editor` you set globally earlier. But remember, the bash command to create or edit a new file will depend on the editor you choose (it might not be `nano`). For a refresher on text editors, check out ["Which Editor?"](https://swcarpentry.github.io/shell-novice/03-create/) in [The Unix Shell](https://swcarpentry.github.io/shell-novice/) lesson.
+In particular, those does not have to be the `core.editor` you set globally earlier. But remember, the bash command to create or edit a new file will depend on the editor you choose (it might not be `nano`). For a refresher on text editors, check out ["Which Editor?"](https://swcarpentry.github.io/shell-novice/03-create/) in [The Unix Shell](https://swcarpentry.github.io/shell-novice/) lesson.
 
 ~~~
 $ nano mars.txt
